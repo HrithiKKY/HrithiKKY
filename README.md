@@ -98,6 +98,6 @@ I build useful software and enjoy turning ambitious ideas into working products.
 
 <br/><br/>
 
-***⭐ From [hrithiky](https://github.com/hrithiky) · built with code, AI & a little chaos 😈***
+***⭐ From [hrithiKKY](https://github.com/hrithiKKY) · built with code, AI & a little chaos 😈***
 
 </div>
