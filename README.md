@@ -15,7 +15,7 @@
 <img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/0_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="0 followers" />
 
 </div>
-
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=hrithikky&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 
 ## ⚡ whoami
